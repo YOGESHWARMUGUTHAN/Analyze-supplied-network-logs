@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All 24 rows show OK,"All 24 rows show OK	",Pass ,T01.png
+T02,Missing or empty input,"	Record count is 0",Record count is 0,Pass ,T02.png
+T03,Constraint violation,H2 shows Invalid severity,"H2 shows Invalid severity	",Pass ,T03.png
